@@ -1,0 +1,23 @@
+
+{
+  "geode": "5.0.0",
+  "gd": {
+    "android": "2.2801"
+  },
+  "id": "developer.tbots",
+  "name": "TBOTS",
+  "version": "1.0.0",
+  "developer": "TBOTS Developer",
+  "description": "TBOTS Bot Menu and Internal Replay Recorder for Geometry Dash.",
+  "dependencies": {
+    "geode.node-ids": ">=v1.25.1"
+  },
+  "settings": {
+    "enable-bot": {
+      "type": "bool",
+      "name": "Enable TBOTS",
+      "description": "Enable or disable TBOTS features.",
+      "default": false
+    }
+  }
+}
